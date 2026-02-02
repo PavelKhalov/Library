@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Найти кНИГУ</title>
+</head>
+<body>
+<h1>Найти кНИГУ</h1>
+
+<form th:method="POST" th:action="@{/book/search}">
+    <label for="title">Введите название книги</label>
+    <input type="text" id="title" name="str" th:value="${param.str}" required>
+    <br>
+    <input type="submit" value="Найти!">
+</form>
+
+</body>
+</html>
